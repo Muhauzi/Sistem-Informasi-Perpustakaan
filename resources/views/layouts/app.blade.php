@@ -81,7 +81,7 @@
         <div class="flex flex-1 overflow-hidden">
             <!-- Sidebar -->
             <aside id="sidebar"
-                class="absolute md:static top-14 md:top-0 left-0 h-[calc(100vh-3.5rem)] md:h-screen w-64 bg-white dark:bg-gray-800 border-r border-gray-200 dark:border-gray-700 overflow-y-auto transform md:transform-none transition-transform duration-200 ease-in-out -translate-x-full md:translate-x-0 z-40">
+                class="absolute md:static top-14 md:top-0 left-0 h-[calc(100vh-3.5rem)] md:h-screen w-64 bg-white dark:bg-gray-800 border-r border-gray-200 dark:border-gray-700 overflow-y-auto transform md:transform-none transition-transform duration-200 ease-in-out -translate-x-full md:translate-x-0 z-30">
                 <div class="p-4">
                     <h2 class="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-4">Navigation</h2>
                     <nav class="space-y-1 text-sm">

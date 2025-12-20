@@ -45,4 +45,11 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    // Dalam class User extends Authenticatable
+    public function member()
+    {
+        // Relasi One to One
+        return $this->hasOne(Member::class, 'user_id');
+    }
 }
